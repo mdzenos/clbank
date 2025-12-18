@@ -1,0 +1,16 @@
+# Bỏ qua thư mục .git
+.git/
+
+# Bỏ qua các tệp log
+*.log
+
+# Bỏ qua thư mục node_modules
+node_modules/
+storage/debugbar/
+storage/log/
+
+# Bỏ qua các file build hoặc temporary file
+*.tmp
+build/
+.idea
+mysql_data
